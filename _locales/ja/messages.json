@@ -1,0 +1,37 @@
+{
+  "extName": { "message": "Notebook Finish Notifier" },
+  "extDescription": {
+    "message": "Jupyter ノートブックの長い実行が終わったら、デスクトップ通知で知らせます。通知するだけで、セッションの維持は行いません。"
+  },
+  "settingEnabled": { "message": "実行が終わったら通知する" },
+  "settingMinDuration": { "message": "これより短い実行は通知しない" },
+  "optSeconds": { "message": "$1 秒" },
+  "optOneMinute": { "message": "1 分" },
+  "optMinutes": { "message": "$1 分" },
+  "settingWhileViewing": { "message": "ノートブックのタブを見ているときも通知する" },
+  "testButton": { "message": "テスト通知を送る" },
+  "testHint": {
+    "message": "何も出ないときは、OS の設定で Chrome の通知を許可してください。"
+  },
+  "testTitle": { "message": "テスト通知" },
+  "testBody": { "message": "通知は正常に届いています。" },
+  "recentHeading": { "message": "最近の実行" },
+  "emptyHistory": {
+    "message": "まだ記録がありません。対応ページで 5 秒以上かかった実行がここに表示されます。"
+  },
+  "clearHistory": { "message": "消去" },
+  "kindStopped": { "message": "停止" },
+  "reasonTooShort": { "message": "通知なし:短い実行" },
+  "reasonViewing": { "message": "通知なし:タブを表示中" },
+  "untitledNotebook": { "message": "ノートブック" },
+  "notifyFinishedTitle": { "message": "実行が終わりました: $1" },
+  "notifyFinishedBody": { "message": "所要時間 $1($2)" },
+  "notifyStoppedTitle": { "message": "実行が止まりました: $1" },
+  "notifyStoppedBody": { "message": "$1 実行したところで、カーネルが再起動または切断されました($2)" },
+  "durationS": { "message": "$1秒" },
+  "durationMS": { "message": "$1分$2秒" },
+  "durationHM": { "message": "$1時間$2分" },
+  "footerNote": {
+    "message": "通知するだけの拡張です。クリックの代行、再接続、セッションの維持は行いません。"
+  }
+}

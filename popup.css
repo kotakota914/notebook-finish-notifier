@@ -1,0 +1,169 @@
+:root {
+  color-scheme: light dark;
+  --text: #1f1f1f;
+  --muted: #5f6368;
+  --line: #e0e3e7;
+  --bg: #ffffff;
+  --accent: #0b6e5f;
+  --stopped: #b06000;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e8eaed;
+    --muted: #9aa0a6;
+    --line: #3c4043;
+    --bg: #202124;
+    --accent: #6fd3c1;
+    --stopped: #fdd663;
+  }
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  padding: 12px 14px 12px;
+  font: 13px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* 設定: チェックボックスの行と、ラベル + 選択欄の行 */
+.settings {
+  display: grid;
+  gap: 8px;
+  padding-bottom: 12px;
+}
+
+.check {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.check input {
+  margin: 3px 0 0;
+  accent-color: var(--accent);
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+select {
+  padding: 3px 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+}
+
+#test {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent);
+  background: transparent;
+  cursor: pointer;
+}
+
+#test:hover {
+  background: var(--line);
+}
+
+.note {
+  margin: 0;
+  color: var(--muted);
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.link {
+  padding: 0;
+  border: 0;
+  font: inherit;
+  color: var(--muted);
+  background: transparent;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link:hover {
+  color: var(--text);
+}
+
+ul {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 1行 = 左にノートブック名、右に所要時間、下に日時などの補足 */
+li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: 'name duration' 'detail detail';
+  column-gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.name {
+  grid-area: name;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.duration {
+  grid-area: duration;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+li.stopped .duration {
+  color: var(--stopped);
+}
+
+.detail {
+  grid-area: detail;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+#empty {
+  padding: 6px 0;
+}
+
+.footer {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}

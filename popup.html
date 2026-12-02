@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1 data-i18n="extName"></h1>
+
+    <!-- 設定 -->
+    <section class="settings">
+      <label class="check">
+        <input id="enabled" type="checkbox" />
+        <span data-i18n="settingEnabled"></span>
+      </label>
+      <label class="row" for="minSeconds">
+        <span data-i18n="settingMinDuration"></span>
+        <select id="minSeconds"></select>
+      </label>
+      <label class="check">
+        <input id="notifyWhileViewing" type="checkbox" />
+        <span data-i18n="settingWhileViewing"></span>
+      </label>
+      <button id="test" type="button" data-i18n="testButton"></button>
+      <p id="testHint" class="note" role="status" hidden data-i18n="testHint"></p>
+    </section>
+
+    <!-- 最近の実行(通知を見逃したときに確認できる) -->
+    <section>
+      <div class="heading">
+        <h2 data-i18n="recentHeading"></h2>
+        <button id="clear" type="button" class="link" hidden data-i18n="clearHistory"></button>
+      </div>
+      <ul id="history"></ul>
+      <p id="empty" class="note" hidden data-i18n="emptyHistory"></p>
+    </section>
+
+    <p class="footer" data-i18n="footerNote"></p>
+
+    <script src="logic.js"></script>
+    <script src="storage.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

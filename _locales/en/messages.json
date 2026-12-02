@@ -1,0 +1,37 @@
+{
+  "extName": { "message": "Notebook Finish Notifier" },
+  "extDescription": {
+    "message": "Desktop notification when a long Jupyter notebook run finishes. It only notifies: it never keeps a session alive."
+  },
+  "settingEnabled": { "message": "Notify me when a run finishes" },
+  "settingMinDuration": { "message": "Skip runs shorter than" },
+  "optSeconds": { "message": "$1 seconds" },
+  "optOneMinute": { "message": "1 minute" },
+  "optMinutes": { "message": "$1 minutes" },
+  "settingWhileViewing": { "message": "Also notify while I am looking at the notebook tab" },
+  "testButton": { "message": "Send a test notification" },
+  "testHint": {
+    "message": "Nothing appeared? Allow notifications for Chrome in your system settings."
+  },
+  "testTitle": { "message": "Test notification" },
+  "testBody": { "message": "Notifications are working." },
+  "recentHeading": { "message": "Recent runs" },
+  "emptyHistory": {
+    "message": "No runs yet. Runs of 5 seconds or longer on a supported page appear here."
+  },
+  "clearHistory": { "message": "Clear" },
+  "kindStopped": { "message": "stopped" },
+  "reasonTooShort": { "message": "Not notified: short run" },
+  "reasonViewing": { "message": "Not notified: tab was in view" },
+  "untitledNotebook": { "message": "Notebook" },
+  "notifyFinishedTitle": { "message": "Finished: $1" },
+  "notifyFinishedBody": { "message": "Ran for $1 ($2)" },
+  "notifyStoppedTitle": { "message": "Stopped: $1" },
+  "notifyStoppedBody": { "message": "The kernel restarted or disconnected after $1 ($2)" },
+  "durationS": { "message": "$1 s" },
+  "durationMS": { "message": "$1 min $2 s" },
+  "durationHM": { "message": "$1 h $2 min" },
+  "footerNote": {
+    "message": "Notify only. This extension never clicks, reconnects, or keeps a session alive."
+  }
+}
