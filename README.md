@@ -14,7 +14,7 @@ Start a training run, switch to another tab, and get a desktop notification when
 
 > **Unofficial.** This project is not affiliated with, endorsed by, or sponsored by Project Jupyter, Google, or Kaggle. "Jupyter", "Colab", and "Kaggle" are trademarks of their owners.
 
-> **Notify only.** This extension watches and notifies. It never clicks, types, reconnects, or keeps a session alive, and it never will. Tools that fake activity to dodge idle timeouts break the terms of the hosted notebook services.
+> **Notify only.** This extension watches and notifies. It never clicks, types, reconnects, or keeps a session alive, and it never will. Faking activity to get around the idle timeouts of hosted notebook services is out of scope by design.
 
 **Status:** v0.1.0, an early version. Not yet published on the Chrome Web Store. Install it from source (see below).
 
@@ -132,6 +132,14 @@ restarting → unknown → idle → (6 ms) → busy → … → idle
 ```
 
 Without the wait, that 6 ms of `idle` would look like the end of a run.
+
+## Built with
+
+- **JavaScript, HTML, and CSS** with no framework and no build step
+- **Chrome Extensions Manifest V3**: content script, service worker, `chrome.notifications`, `chrome.storage`, `chrome.i18n`
+- **`MutationObserver`** to react to changes in the page
+- **`node:test`** (built into Node.js) for the automated tests
+- **Python standard library** (`zlib`, `struct`) to generate the icons
 
 ## Design decisions
 
